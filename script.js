@@ -97,7 +97,7 @@ if (personalGrowthQuiz) {
       fit: 'Für eine kurze, geführte Schreib- und Reflexionsroutine',
       pros: ['klar vorgegebene Fragen', 'geringer täglicher Zeitaufwand', 'kein eigenes Seitensystem nötig'],
       cons: ['weniger flexibel', 'kein umfassendes Produktivitäts- oder Gewohnheitssystem'],
-      link: 'https://www.amazon.de/dp/3499005190?tag=happyplaced01-21',
+      link: 'https://www.amazon.de/dp/3499009838?tag=happyplaced01-21',
       weights: { reflection: 5, write: 5, short: 5, guided: 5, consistency: 2 }
     },
     {
