@@ -16,6 +16,9 @@
     .sample ol {padding-left:1.6rem;}
     .sample li {padding-block:.45rem;}
     .sample a:not(.button) {text-decoration:underline; text-underline-offset:3px;}
+    .sample .sample-download {display:inline-flex; min-height:44px; align-items:center; justify-content:center; text-align:center; white-space:normal;}
+    .sample .sample-download-note {margin:.55rem 0 0;}
+    @media (max-width:480px) { .sample .sample-download {width:100%; box-sizing:border-box;} }
   </style>
 </head>
 <body>
@@ -28,8 +31,8 @@
     <h1>7 Fragen für 7 Tage</h1>
     <p>Keine leere Seite und kein perfektes Tagebuch. Such dir eine Frage aus und schreib einen Satz. Wenn du einen Tag auslässt, mach beim nächsten weiter.</p>
     <blockquote>Welche Entscheidung würde Leichtigkeit in dieser Woche vereinfachen?</blockquote>
-    <a class="button primary" href="downloads/Happy-Place-7-Fragen-fuer-7-Tage.pdf" download>7 Fragen als PDF herunterladen</a>
-    <p>Kostenlos, ohne Anmeldung und ohne Newsletter-Pflicht.</p>
+    <a class="button primary sample-download" href="downloads/Happy-Place-7-Fragen-fuer-7-Tage.pdf" download aria-describedby="pdf-hinweis">Kostenloses PDF herunterladen</a>
+    <p class="sample-download-note" id="pdf-hinweis">Ohne Anmeldung. Du kannst alle sieben Fragen auch direkt weiter unten lesen.</p>
     <section aria-labelledby="fragen">
       <h2 id="fragen">Direkt hier anfangen</h2>
       <ol>
